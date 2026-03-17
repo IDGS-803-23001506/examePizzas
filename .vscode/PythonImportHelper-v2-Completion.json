@@ -1,0 +1,550 @@
+[
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "flash",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "url_for",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "Flask",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "flash",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "url_for",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "extract",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "func",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "func",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "create_engine",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "forms",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "forms",
+        "description": "forms",
+        "detail": "forms",
+        "documentation": {}
+    },
+    {
+        "label": "Cliente",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "Pedido",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "Cliente",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "DetallePedido",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "Pedido",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "Pizza",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "importPath": "models",
+        "description": "models",
+        "isExtraImport": true,
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "Migrate",
+        "importPath": "flask_migrate",
+        "description": "flask_migrate",
+        "isExtraImport": true,
+        "detail": "flask_migrate",
+        "documentation": {}
+    },
+    {
+        "label": "CSRFProtect",
+        "importPath": "flask_wtf.csrf",
+        "description": "flask_wtf.csrf",
+        "isExtraImport": true,
+        "detail": "flask_wtf.csrf",
+        "documentation": {}
+    },
+    {
+        "label": "DevelopmentConfig",
+        "importPath": "config",
+        "description": "config",
+        "isExtraImport": true,
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "consultas",
+        "importPath": "consultas.routes",
+        "description": "consultas.routes",
+        "isExtraImport": true,
+        "detail": "consultas.routes",
+        "documentation": {}
+    },
+    {
+        "label": "pedidos",
+        "importPath": "pedidos.routes",
+        "description": "pedidos.routes",
+        "isExtraImport": true,
+        "detail": "pedidos.routes",
+        "documentation": {}
+    },
+    {
+        "label": "Form",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "IntegerField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "RadioField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "StringField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "validators",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "SQLAlchemy",
+        "importPath": "flask_sqlalchemy",
+        "description": "flask_sqlalchemy",
+        "isExtraImport": true,
+        "detail": "flask_sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "consultaPorDia",
+        "kind": 2,
+        "importPath": "consultas.routes",
+        "description": "consultas.routes",
+        "peekOfCode": "def consultaPorDia():\n    create_form = forms.consultaForm(request.form)\n    resultados  = []\n    total_busq  = 0\n    if request.method == 'POST':\n        valor   = create_form.valor.data.strip().lower()\n        num_dia = dias.get(valor)\n        if num_dia is not None:\n            resultados = db.session.query(Pedido, Cliente)\\\n                .join(Cliente, Pedido.id_cliente == Cliente.id_cliente)\\",
+        "detail": "consultas.routes",
+        "documentation": {}
+    },
+    {
+        "label": "consultaPorMes",
+        "kind": 2,
+        "importPath": "consultas.routes",
+        "description": "consultas.routes",
+        "peekOfCode": "def consultaPorMes():\n    create_form = forms.consultaForm(request.form)\n    resultados  = []\n    total_busq  = 0\n    if request.method == 'POST':\n        valor   = create_form.valor.data.strip().lower()\n        num_mes = meses.get(valor)\n        if num_mes is not None:\n            resultados = db.session.query(Pedido, Cliente)\\\n                .join(Cliente, Pedido.id_cliente == Cliente.id_cliente)\\",
+        "detail": "consultas.routes",
+        "documentation": {}
+    },
+    {
+        "label": "consultaPorRango",
+        "kind": 2,
+        "importPath": "consultas.routes",
+        "description": "consultas.routes",
+        "peekOfCode": "def consultaPorRango():\n    create_form = forms.consultaForm(request.form)\n    resultados  = []\n    total_busq  = 0\n    if request.method == 'POST':\n        if create_form.fecha_ini.data and create_form.fecha_fin.data:\n            resultados = db.session.query(Pedido, Cliente)\\\n                .join(Cliente, Pedido.id_cliente == Cliente.id_cliente)\\\n                .filter(Pedido.fecha >= create_form.fecha_ini.data,\n                        Pedido.fecha <= create_form.fecha_fin.data)\\",
+        "detail": "consultas.routes",
+        "documentation": {}
+    },
+    {
+        "label": "dias",
+        "kind": 5,
+        "importPath": "consultas.routes",
+        "description": "consultas.routes",
+        "peekOfCode": "dias = {\n    'lunes': 2, 'martes': 3, 'miercoles': 4, 'miércoles': 4,\n    'jueves': 5, 'viernes': 6, 'sabado': 7, 'sábado': 7, 'domingo': 1\n}\nmeses = {\n    'enero': 1, 'febrero': 2, 'marzo': 3, 'abril': 4,\n    'mayo': 5, 'junio': 6, 'julio': 7, 'agosto': 8,\n    'septiembre': 9, 'octubre': 10, 'noviembre': 11, 'diciembre': 12\n}\n@consultas.route(\"/consultaPorDia\", methods=['GET', 'POST'])",
+        "detail": "consultas.routes",
+        "documentation": {}
+    },
+    {
+        "label": "meses",
+        "kind": 5,
+        "importPath": "consultas.routes",
+        "description": "consultas.routes",
+        "peekOfCode": "meses = {\n    'enero': 1, 'febrero': 2, 'marzo': 3, 'abril': 4,\n    'mayo': 5, 'junio': 6, 'julio': 7, 'agosto': 8,\n    'septiembre': 9, 'octubre': 10, 'noviembre': 11, 'diciembre': 12\n}\n@consultas.route(\"/consultaPorDia\", methods=['GET', 'POST'])\ndef consultaPorDia():\n    create_form = forms.consultaForm(request.form)\n    resultados  = []\n    total_busq  = 0",
+        "detail": "consultas.routes",
+        "documentation": {}
+    },
+    {
+        "label": "leer_carrito",
+        "kind": 2,
+        "importPath": "pedidos.routes",
+        "description": "pedidos.routes",
+        "peekOfCode": "def leer_carrito():\n    if os.path.exists(carrito):\n        with open(carrito, 'r') as f:\n            return json.load(f)\n    return {'carrito': [], 'cliente': {'nombre': '', 'direccion': '', 'telefono': ''}}\ndef guardar_carrito(datos):\n    with open(carrito, 'w') as f:\n        json.dump(datos, f)\n@pedidos.route(\"/pedidos\")\ndef listadoPedidos():",
+        "detail": "pedidos.routes",
+        "documentation": {}
+    },
+    {
+        "label": "guardar_carrito",
+        "kind": 2,
+        "importPath": "pedidos.routes",
+        "description": "pedidos.routes",
+        "peekOfCode": "def guardar_carrito(datos):\n    with open(carrito, 'w') as f:\n        json.dump(datos, f)\n@pedidos.route(\"/pedidos\")\ndef listadoPedidos():\n    create_form   = forms.pedidoForm(request.form)\n    lista_pedidos = Pedido.query.all()\n    return render_template(\"pedidos/listadoPedidos.html\", form=create_form, pedidos=lista_pedidos)\n@pedidos.route(\"/nuevoPedido\", methods=['GET', 'POST'])\ndef nuevoPedido():",
+        "detail": "pedidos.routes",
+        "documentation": {}
+    },
+    {
+        "label": "listadoPedidos",
+        "kind": 2,
+        "importPath": "pedidos.routes",
+        "description": "pedidos.routes",
+        "peekOfCode": "def listadoPedidos():\n    create_form   = forms.pedidoForm(request.form)\n    lista_pedidos = Pedido.query.all()\n    return render_template(\"pedidos/listadoPedidos.html\", form=create_form, pedidos=lista_pedidos)\n@pedidos.route(\"/nuevoPedido\", methods=['GET', 'POST'])\ndef nuevoPedido():\n    create_form = forms.pedidoForm(request.form)\n    ventas_dia = db.session.query(\n        Cliente.nombre,\n        Pedido.id_pedido,",
+        "detail": "pedidos.routes",
+        "documentation": {}
+    },
+    {
+        "label": "nuevoPedido",
+        "kind": 2,
+        "importPath": "pedidos.routes",
+        "description": "pedidos.routes",
+        "peekOfCode": "def nuevoPedido():\n    create_form = forms.pedidoForm(request.form)\n    ventas_dia = db.session.query(\n        Cliente.nombre,\n        Pedido.id_pedido,\n        Pedido.total\n    ).join(Pedido, Pedido.id_cliente == Cliente.id_cliente)\\\n    .filter(Pedido.fecha == datetime.date.today())\\\n    .all()\n    total_dia = sum(float(v.total) for v in ventas_dia)",
+        "detail": "pedidos.routes",
+        "documentation": {}
+    },
+    {
+        "label": "detallePedido",
+        "kind": 2,
+        "importPath": "pedidos.routes",
+        "description": "pedidos.routes",
+        "peekOfCode": "def detallePedido():\n    id_pedido = request.args.get('id')\n    pedido1   = db.session.query(Pedido).filter(Pedido.id_pedido == id_pedido).first()\n    cliente1  = db.session.query(Cliente).filter(Cliente.id_cliente == pedido1.id_cliente).first()\n    detalles  = DetallePedido.query.filter_by(id_pedido=id_pedido).all()\n    return render_template(\"pedidos/detallePedido.html\",\n                           pedido=pedido1,\n                           cliente=cliente1,\n                           detalles=detalles)",
+        "detail": "pedidos.routes",
+        "documentation": {}
+    },
+    {
+        "label": "ingre",
+        "kind": 5,
+        "importPath": "pedidos.routes",
+        "description": "pedidos.routes",
+        "peekOfCode": "ingre = {'Jamon': 10, 'Pina': 10, 'Champinones': 10}\ncarrito= 'carrito.json'\ndef leer_carrito():\n    if os.path.exists(carrito):\n        with open(carrito, 'r') as f:\n            return json.load(f)\n    return {'carrito': [], 'cliente': {'nombre': '', 'direccion': '', 'telefono': ''}}\ndef guardar_carrito(datos):\n    with open(carrito, 'w') as f:\n        json.dump(datos, f)",
+        "detail": "pedidos.routes",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def index():\n    return render_template(\"index.html\")\nif __name__ == '__main__':\n    csrf.init_app(app)\n    with app.app_context():\n        db.create_all()\n    app.run()",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "app = Flask(__name__)\napp.config.from_object(DevelopmentConfig)\napp.register_blueprint(pedidos)\napp.register_blueprint(consultas)\ndb.init_app(app)\nmigrate = Migrate(app, db)\ncsrf = CSRFProtect()\n@app.route(\"/\")\ndef index():\n    return render_template(\"index.html\")",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "migrate",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "migrate = Migrate(app, db)\ncsrf = CSRFProtect()\n@app.route(\"/\")\ndef index():\n    return render_template(\"index.html\")\nif __name__ == '__main__':\n    csrf.init_app(app)\n    with app.app_context():\n        db.create_all()\n    app.run()",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "csrf",
+        "kind": 5,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "csrf = CSRFProtect()\n@app.route(\"/\")\ndef index():\n    return render_template(\"index.html\")\nif __name__ == '__main__':\n    csrf.init_app(app)\n    with app.app_context():\n        db.create_all()\n    app.run()",
+        "detail": "app",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "kind": 6,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "class Config(object):\n    SECRET_KEY=\"ClaveSecreta\"\n    SESSION_COOKIE_SECURE=False\nclass DevelopmentConfig(Config):\n    DEBUG=True\n    SQLALCHEMY_DATABASE_URI='mysql+pymysql://root:root@127.0.0.1/proyectoPizzas'\n    SQLALCHEMY_TRACK_MODIFICATIONS=False",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "DevelopmentConfig",
+        "kind": 6,
+        "importPath": "config",
+        "description": "config",
+        "peekOfCode": "class DevelopmentConfig(Config):\n    DEBUG=True\n    SQLALCHEMY_DATABASE_URI='mysql+pymysql://root:root@127.0.0.1/proyectoPizzas'\n    SQLALCHEMY_TRACK_MODIFICATIONS=False",
+        "detail": "config",
+        "documentation": {}
+    },
+    {
+        "label": "pedidoForm",
+        "kind": 6,
+        "importPath": "forms",
+        "description": "forms",
+        "peekOfCode": "class pedidoForm(Form):\n    id_pedido=IntegerField('id_pedido')\n    nombre=StringField('Nombre',    [validators.DataRequired(message='El campo es requerido')])\n    direccion=StringField('Direccion', [validators.DataRequired(message='El campo es requerido')])\n    telefono=StringField('Telefono',  [validators.DataRequired(message='El campo es requerido')])\n    tamano=RadioField('Tamano', choices=[('Chica','Chica $40'),('Mediana','Mediana $80'),('Grande','Grande $120')],\n                           validators=[validators.DataRequired(message='Selecciona un tamaño')], default='Chica')\n    cantidad=IntegerField('Cantidad', [validators.DataRequired(message='El campo es requerido')])\nclass consultaForm(Form):\n    valor=StringField('Dia o Mes')",
+        "detail": "forms",
+        "documentation": {}
+    },
+    {
+        "label": "consultaForm",
+        "kind": 6,
+        "importPath": "forms",
+        "description": "forms",
+        "peekOfCode": "class consultaForm(Form):\n    valor=StringField('Dia o Mes')\n    fecha_ini=StringField('Fecha Inicio')\n    fecha_fin=StringField('Fecha Fin')",
+        "detail": "forms",
+        "documentation": {}
+    },
+    {
+        "label": "Cliente",
+        "kind": 6,
+        "importPath": "models",
+        "description": "models",
+        "peekOfCode": "class Cliente(db.Model):\n    __tablename__ = 'clientes'\n    id_cliente=db.Column(db.Integer, primary_key=True)\n    nombre=db.Column(db.String(100))\n    direccion=db.Column(db.String(200)) \n    telefono=db.Column(db.String(20))\n    pedidos=db.relationship('Pedido', back_populates='cliente')\nclass Pedido(db.Model):\n    __tablename__ = 'pedidos'\n    id_pedido=db.Column(db.Integer, primary_key=True)",
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "Pedido",
+        "kind": 6,
+        "importPath": "models",
+        "description": "models",
+        "peekOfCode": "class Pedido(db.Model):\n    __tablename__ = 'pedidos'\n    id_pedido=db.Column(db.Integer, primary_key=True)\n    id_cliente=db.Column(db.Integer, db.ForeignKey('clientes.id_cliente'), nullable=False)\n    fecha=db.Column(db.Date, default=datetime.date.today)\n    total=db.Column(db.Numeric(10, 2), default=0)\n    cliente=db.relationship('Cliente', back_populates='pedidos')\n    detalles=db.relationship('DetallePedido', back_populates='pedido')\nclass Pizza(db.Model):\n    __tablename__ = 'pizzas'",
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "Pizza",
+        "kind": 6,
+        "importPath": "models",
+        "description": "models",
+        "peekOfCode": "class Pizza(db.Model):\n    __tablename__ = 'pizzas'\n    id_pizza=db.Column(db.Integer, primary_key=True)\n    tamano=db.Column(db.String(20))\n    ingredientes=db.Column(db.String(200))\n    precio=db.Column(db.Numeric(8, 2))\n    detalles=db.relationship('DetallePedido', back_populates='pizza')\nclass DetallePedido(db.Model):\n    __tablename__ = 'detalle_pedido'\n    id_detalle=db.Column(db.Integer, primary_key=True)",
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "DetallePedido",
+        "kind": 6,
+        "importPath": "models",
+        "description": "models",
+        "peekOfCode": "class DetallePedido(db.Model):\n    __tablename__ = 'detalle_pedido'\n    id_detalle=db.Column(db.Integer, primary_key=True)\n    id_pedido=db.Column(db.Integer, db.ForeignKey('pedidos.id_pedido'), nullable=False)\n    id_pizza=db.Column(db.Integer, db.ForeignKey('pizzas.id_pizza'), nullable=False)\n    cantidad=db.Column(db.Integer, nullable=False)\n    subtotal=db.Column(db.Numeric(10, 2))\n    pedido=db.relationship('Pedido', back_populates='detalles')\n    pizza=db.relationship('Pizza', back_populates='detalles')",
+        "detail": "models",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "kind": 5,
+        "importPath": "models",
+        "description": "models",
+        "peekOfCode": "db = SQLAlchemy()\nclass Cliente(db.Model):\n    __tablename__ = 'clientes'\n    id_cliente=db.Column(db.Integer, primary_key=True)\n    nombre=db.Column(db.String(100))\n    direccion=db.Column(db.String(200)) \n    telefono=db.Column(db.String(20))\n    pedidos=db.relationship('Pedido', back_populates='cliente')\nclass Pedido(db.Model):\n    __tablename__ = 'pedidos'",
+        "detail": "models",
+        "documentation": {}
+    }
+]

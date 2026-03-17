@@ -1,0 +1,79 @@
+{%extends "layout.html"%}
+{%block container%}
+
+<div class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default mt-5">
+
+    <form action="" method="POST" novalidate class="px-6 py-4 border-b border-default">
+        {{form.csrf_token}}
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+
+        <h3 class="mb-3 text-lg font-semibold text-heading">Consulta por Rango de Fechas</h3>
+
+        <div class="grid grid-cols-4 gap-4">
+            <div>
+                <label class="block text-sm font-medium mb-1">Fecha inicio</label>
+                <input type="date" name="fecha_ini"
+                    class="block py-2.5 px-3 w-full text-sm bg-transparent border-2 border-gray-300 appearance-none dark:border-gray-600"
+                    value="{{fecha_ini}}">
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-1">Fecha fin</label>
+                <input type="date" name="fecha_fin"
+                    class="block py-2.5 px-3 w-full text-sm bg-transparent border-2 border-gray-300 appearance-none dark:border-gray-600"
+                    value="{{fecha_fin}}">
+            </div>
+            <div class="flex items-end">
+                <input type="submit" value="Buscar"
+                    class="text-white bg-blue-700 hover:bg-blue-800 px-4 py-2 rounded cursor-pointer">
+            </div>
+        </div>
+    </form>
+
+    <table class="w-full text-sm text-left rtl:text-right text-body">
+        <thead class="text-sm text-body bg-neutral-secondary-soft border-b rounded-base border-default">
+            <tr>
+                <th scope="row" class="px-6 py-3 font-medium">Cliente</th>
+                <th scope="row" class="px-6 py-3 font-medium">Teléfono</th>
+                <th scope="row" class="px-6 py-3 font-medium">Fecha</th>
+                <th scope="row" class="px-6 py-3 font-medium">Total</th>
+                <th scope="row" class="px-6 py-3 font-medium">Detalle</th>
+            </tr>
+        </thead>
+        <tbody>
+            {%for r in resultados%}
+            <tr class="bg-neutral-primary border-b border-default">
+                <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">{{r.Cliente.nombre}}</th>
+                <td class="px-6 py-4">{{r.Cliente.telefono}}</td>
+                <td class="px-6 py-4">{{r.Pedido.fecha}}</td>
+                <td class="px-6 py-4 font-medium text-green-700">${{"%.2f"|format(r.Pedido.total)}}</td>
+                <td class="px-6 py-4">
+                    <a href="detallePedido?id={{r.Pedido.id_pedido}}" class="text-white bg-purple-500 hover:bg-purple-600 rounded-base text-sm px-4 py-2">
+                        Detalles
+                    </a>
+                </td>
+            </tr>
+            {%else%}
+            <tr class="bg-neutral-primary">
+                <td colspan="5" class="px-6 py-8 text-center text-body">No se encontraron resultados.</td>
+            </tr>
+            {%endfor%}
+        </tbody>
+    </table>
+
+    {%if resultados%}
+    <div class="flex justify-end px-6 py-3 border-t border-default">
+        <p class="text-sm font-bold text-heading">
+            Total acumulado: <span class="text-green-700">${{"%.2f"|format(total)}}</span>
+        </p>
+    </div>
+    {%endif%}
+
+    <div class="px-6 pb-4">
+        <a href="/nuevoPedido" class="bg-green-500 text-white px-4 py-2 rounded">
+            Regresar
+        </a>
+    </div>
+
+</div>
+
+{%endblock%}

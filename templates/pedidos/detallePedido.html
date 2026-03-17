@@ -1,0 +1,43 @@
+{%extends "layout.html"%}
+{%block container%}
+
+<div class="bg-neutral-primary-soft block w-lg p-6 border border-default rounded-base shadow-xs">
+    <h5 class="mb-3 font-semibold tracking-tight text-heading leading-8">Pedido #{{pedido.id_pedido}}</h5>
+    <h5 class="mb-3 font-semibold tracking-tight text-heading leading-8">Cliente: {{cliente.nombre}}</h5>
+    <h5 class="mb-3 font-semibold tracking-tight text-heading leading-8">Dirección: {{cliente.direccion}}</h5>
+    <h5 class="mb-3 font-semibold tracking-tight text-heading leading-8">Teléfono: {{cliente.telefono}}</h5>
+    <h5 class="mb-3 font-semibold tracking-tight text-heading leading-8">Fecha: {{pedido.fecha}}</h5>
+    <h5 class="mb-3 font-semibold tracking-tight text-green-700 leading-8">Total: ${{pedido.total}}</h5>
+
+    <h5 class="mb-3 font-semibold tracking-tight text-heading leading-8">Pizzas del pedido:</h5>
+    <table class="w-full text-sm text-left text-body mb-6">
+        <thead class="text-sm text-body bg-neutral-secondary-soft border-b border-default">
+            <tr>
+                <th scope="row" class="px-4 py-3 font-medium">Tamaño</th>
+                <th scope="row" class="px-4 py-3 font-medium">Ingredientes</th>
+                <th scope="row" class="px-4 py-3 font-medium">Cantidad</th>
+                <th scope="row" class="px-4 py-3 font-medium">Subtotal</th>
+            </tr>
+        </thead>
+        <tbody>
+            {%for d in detalles%}
+            <tr class="bg-neutral-primary border-b border-default">
+                <td class="px-4 py-3">{{d.pizza.tamano}}</td>
+                <td class="px-4 py-3">{{d.pizza.ingredientes}}</td>
+                <td class="px-4 py-3">{{d.cantidad}}</td>
+                <td class="px-4 py-3 font-medium text-green-700">${{d.subtotal}}</td>
+            </tr>
+            {%else%}
+            <tr class="bg-neutral-primary">
+                <td colspan="4" class="px-4 py-6 text-center text-body">Sin detalles.</td>
+            </tr>
+            {%endfor%}
+        </tbody>
+    </table>
+
+    <a href="{{request.referrer}}" class="bg-green-500 text-white px-4 py-2 rounded">
+        Regresar
+    </a>
+</div>
+
+{%endblock%}
